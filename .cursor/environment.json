@@ -1,0 +1,6 @@
+{
+  "name": "Zatree (Zabbix plugin) — PHP 7.4 + Apache",
+  "install": "bash .cursor/setup.sh",
+  "start": "sudo apache2ctl start 2>/dev/null || sudo apache2ctl restart",
+  "ports": [8080]
+}
